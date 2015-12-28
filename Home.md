@@ -5,5 +5,12 @@ This is  our first game
 ## Ananya
 ## Dvanish
 ## Our coaches
+## Achievements
+# About the Game
+## Why do we need a new game?
+# Citations
+# Credits
+# Game Design
+# User Guide
 
 
