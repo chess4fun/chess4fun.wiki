@@ -41,9 +41,19 @@ This is  our first game
 4. Source images for chess pieces:
 5. Animation:
 6. Code sharing : [github](https://github.com/chess4fun/chess4fun)
-7. Documentation: 
+7. Documentation: [Github-wiki](https://github.com/chess4fun/chess4fun/wiki)
 
 # User Guide
+## Installation
+1. Download the installer from link
+2. You will need a Windows 7 or higher PC
+3. Run the installer in order to install the game
+## Play
+1. Start the game using the game icon on your desktop
+2. After you see the splash screen click any key to strt the game
+3. For each puzzle 4 options are shown
+4. Click the number corresponding to the correct answer in order to score points and move to next puzzle
+5. At any point you can exit the game by clicking the ESC key
 # Upcoming features
 1. Adding user and save game features
 2. Ability to download certificate of achievement
