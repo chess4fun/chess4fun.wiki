@@ -48,6 +48,7 @@ This is  our first game
 1. Download the installer from link
 2. You will need a Windows 7 or higher PC
 3. Run the installer in order to install the game
+
 ## Play
 1. Start the game using the game icon on your desktop
 2. After you see the splash screen click any key to strt the game
