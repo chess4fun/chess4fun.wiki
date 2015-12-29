@@ -6,14 +6,6 @@ This is  our first game
 [images](https://github.com/chess4fun/chess4fun/wiki/Achievements)
 ## Dvanish
 ## Our coaches
-# About the Game
-## Why do we need a new game?
-1. Other chess based games aren't fun and make children lose interest in the game.
-2. Other chess based games make you loose more points when you get something wrong then if you give the correct answer.
-3. Other chess based games don't give you options so that after you check all the options only one is correct.
-4. 
-# Citations
-# Credits
 # Game Tools
 1. Windows based game
 2. Use YOYO Game Maker studio free version
@@ -36,6 +28,15 @@ This is  our first game
 7. A wrong answer will receive negative points (-3) and a correct answer will get you (+3)
 8. There is no restriction on number of trials till getting the correct answer
 9. To exit the game press 'ESC'
+
+# About the Game
+## Why do we need a new game?
+1. Other chess based games aren't fun and make children lose interest in the game.
+2. Other chess based games make you loose more points when you get something wrong then if you give the correct answer.
+3. Other chess based games don't give you options so that after you check all the options only one is correct.
+4. 
+# Citations
+# Credits
 
 
 # User Guide
