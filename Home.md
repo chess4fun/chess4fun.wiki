@@ -13,6 +13,7 @@ This is  our first game
 3. [Mr Data Converter](https://shancarter.github.io/mr-data-converter/) for converting excel data to json
 4. Source images for chess pieces:
 5. Animation:
+
 # Game flow
 1. User is shown a slash screen with game logo. In future we will add cool animations on this page
 2. User needs to press any key to begin
