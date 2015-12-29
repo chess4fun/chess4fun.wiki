@@ -6,13 +6,16 @@ This is  our first game
 [images](https://github.com/chess4fun/chess4fun/wiki/Achievements)
 ## Dvanish
 ## Our coaches
-# Game Tools
-1. Windows based game
-2. Use YOYO Game Maker studio free version
-3. EXCEL for generating puzzle data
-3. [Mr Data Converter](https://shancarter.github.io/mr-data-converter/) for converting excel data to json
-4. Source images for chess pieces:
-5. Animation:
+
+# About the Game
+## Why do we need a new game?
+1. Other chess based games aren't fun and make children lose interest in the game.
+2. Other chess based games make you loose more points when you get something wrong then if you give the correct answer.
+3. Other chess based games don't give you options so that after you check all the options only one is correct.
+4. 
+# Citations
+# Credits
+
 
 # Game flow
 1. User is shown a slash screen with game logo. In future we will add cool animations on this page
@@ -30,15 +33,13 @@ This is  our first game
 8. There is no restriction on number of trials till getting the correct answer
 9. To exit the game press 'ESC'
 
-# About the Game
-## Why do we need a new game?
-1. Other chess based games aren't fun and make children lose interest in the game.
-2. Other chess based games make you loose more points when you get something wrong then if you give the correct answer.
-3. Other chess based games don't give you options so that after you check all the options only one is correct.
-4. 
-# Citations
-# Credits
-
+# Game Tools
+1. Windows based game
+2. Use YOYO Game Maker studio free version
+3. EXCEL for generating puzzle data
+3. [Mr Data Converter](https://shancarter.github.io/mr-data-converter/) for converting excel data to json
+4. Source images for chess pieces:
+5. Animation:
 
 # User Guide
 # Upcoming features
