@@ -11,6 +11,25 @@ This is  our first game
 # Citations
 # Credits
 # Game Design
+1. Windows based game
+2. Uses YOYO Game Maker studio free version 
+## Game flow
+1. User is shown a slash screen with game logo. In future we will add cool animations on this page
+2. User needs to press any key to begin
+3. User starts at level 1
+4. Each level can have any number of puzzles. In the initial version we have three puzzles per each level.
+5. Each level is named after a chess piece. 
+   level 1: Pawn
+   level 2: Knight
+   level 3: Bishop
+   level 4: Rook
+   level 5: Queen
+6. After correctly answering all questions in a level user advances to next level
+7. A wrong answer will receive negative points (-3) and a correct answer will get you (+3)
+8. There is no restriction on number of trials till getting the correct answer
+9. To exit the game press 'ESC'
+
+
 # User Guide
 # Upcoming features
 1. Adding user and save game features
