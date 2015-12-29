@@ -59,10 +59,20 @@ There are four key components to the game
 ## Initialize game
 1. Set the starting game level, puzzle, score etc
 2. Go to the first room 
+
 ## Receive user input and take action
 
-
-
+1. Read the user input.
+2. Check if it is 1, 2,3, 4 or ESC. 
+3. If not display message showing allowed inputs. 
+4. If ESC is pressed close game. 
+5. If 1, 2, 3 or 4 is pressed, check if it matches with the correct answer
+6. If number entered does not match correct answer display message to user to try again
+7. If it matches correct answer, check if user has solved all puzzles in the level
+8. If user solved all puzzles in the level, check if it is the last level
+9. If it is the last level congratulate user on completing the game
+10. If it is not the last level congratulate user on completing the level. Increment the level. Assign points
+11. Restart the room at the current or new level
 
 # User Guide
 ## Installation
@@ -81,4 +91,3 @@ There are four key components to the game
 2. Ability to download certificate of achievement
 3. Ability to change settings such as background, music, puzzles etc
 4. Ability to scan a puzzle
-
