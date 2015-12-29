@@ -43,6 +43,27 @@ This is  our first game
 6. Code sharing : [github](https://github.com/chess4fun/chess4fun)
 7. Documentation: [Github-wiki](https://github.com/chess4fun/chess4fun/wiki)
 
+# Design
+There are four key components to the game
+## Draw the chess board and pieces
+1. Use sprites to design the black and white squares in the chess board. Finally take a snapshot and make it into a background in order to save memory.
+2. Create a sprite for each of 12 chess pieces
+3. Define a json format for reading the game position
+4. Read game position and add the correct sprite in the position specified
+
+## Display puzzle options
+1. Read puzzle options and correct answer from a json file
+2. Display the options in the screen
+3. set global variable for correct answer
+
+## Initialize game
+1. Set the starting game level, puzzle, score etc
+2. Go to the first room 
+## Receive user input and take action
+
+
+
+
 # User Guide
 ## Installation
 1. Download the installer from link
