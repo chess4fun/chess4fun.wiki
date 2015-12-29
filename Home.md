@@ -14,10 +14,14 @@ This is  our first game
 4. 
 # Citations
 # Credits
-# Game Design
+# Game Tools
 1. Windows based game
-2. Uses YOYO Game Maker studio free version 
-## Game flow
+2. Use YOYO Game Maker studio free version
+3. EXCEL for generating puzzle data
+3. [Mr Data Converter](https://shancarter.github.io/mr-data-converter/) for converting excel data to json
+4. Source images for chess pieces:
+5. Animation:
+# Game flow
 1. User is shown a slash screen with game logo. In future we will add cool animations on this page
 2. User needs to press any key to begin
 3. User starts at level 1
