@@ -33,7 +33,7 @@ This is  our first game
 8. There is no restriction on number of trials till getting the correct answer
 9. To exit the game press 'ESC'
 
-# Game Tools
+# Development Tools/ Resources
 1. Windows based game
 2. Use YOYO Game Maker studio free version
 3. EXCEL for generating puzzle data
