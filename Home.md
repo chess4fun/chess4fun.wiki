@@ -13,8 +13,8 @@ This is  our first game
 2. Other chess based games make you loose more points when you get something wrong then if you give the correct answer.
 3. Other chess based games don't give you options so that after you check all the options only one is correct.
 4. 
-# Citations
-# Credits
+
+# Citations/ Credits
 
 
 # Game flow
