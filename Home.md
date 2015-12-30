@@ -56,6 +56,7 @@ There are four key components to the game
 1. Read puzzle options and correct answer from a json file
 2. Display the options in the screen
 3. set global variable for correct answer
+![](https://github.com/chess4fun/chess4fun/blob/master/wikiimages/Draw_Options_Process.PNG)
 
 ## Initialize game
 1. Set the starting game level, puzzle, score etc
