@@ -75,6 +75,7 @@ There are four key components to the game
 9. If it is the last level congratulate user on completing the game
 10. If it is not the last level congratulate user on completing the level. Increment the level. Assign points
 11. Restart the room at the current or new level
+![](https://github.com/chess4fun/chess4fun/blob/master/wikiimages/Analyze_Input_Process.png)
 
 # User Guide
 ## Installation
