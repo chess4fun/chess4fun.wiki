@@ -51,6 +51,7 @@ There are four key components to the game
 3. Define a json format for reading the game position
 4. Read game position and add the correct sprite in the position specified
 ![](https://github.com/chess4fun/chess4fun/blob/master/wikiimages/Draw_Pieces_Process.PNG)
+
 ## Display puzzle options
 1. Read puzzle options and correct answer from a json file
 2. Display the options in the screen
