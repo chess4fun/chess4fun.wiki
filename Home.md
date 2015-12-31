@@ -4,7 +4,7 @@ This is  our first game
 # About Creators
 ## Ananya
 [images](https://github.com/chess4fun/chess4fun/wiki/Achievements)
-## Dvanish
+## Dhvanish
 ## Our coaches
 
 # About the Game
