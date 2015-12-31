@@ -45,6 +45,12 @@ This is  our first game
 7. Documentation: [Github-wiki](https://github.com/chess4fun/chess4fun/wiki)
 
 # Design
+## Definition of Terms
+1. Room
+2. Object
+3. Sprite
+4. Event
+5. Action
 There are four key components to the game
 ## Draw the chess board and pieces
 1. Use sprites to design the black and white squares in the chess board. Finally take a snapshot and make it into a background in order to save memory.
