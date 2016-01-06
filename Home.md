@@ -15,7 +15,9 @@ This is  our first game
 4. 
 
 # Citations/ Credits
-"Chess Icons - Download 60 Free Chess Icons Here." <i>Chess Icons - Download 60 Free Chess Icons Here</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;http://www.iconarchive.com/tag/chess&gt;.
+"Game Maker Basic Chess Tutorial - Part 1/4: Setting Up the Board." <i>YouTube</i>. YouTube, n.d. Web. 06 Jan. 2016. &lt;https://www.youtube.com/watch?v=vEwNYf3rk7U&gt;. <span>Used this video to understand how to create a chess board and lay out chess pieces</span>
+"Chess Icons - Download 60 Free Chess Icons Here." <i>Chess Icons - Download 60 Free Chess Icons Here</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;http://www.iconarchive.com/tag/chess&gt;. <span>Used this source to download various icon for King, Queen etc</span>
+
 
 
 # Game flow
