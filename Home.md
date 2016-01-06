@@ -49,11 +49,12 @@ This is  our first game
 
 # Design
 ## Definition of Terms
-1. Room
-2. Object
-3. Sprite
-4. Event
-5. Action
+1. Room: A room is the screen space in which game is played. There can be multiple rooms. In our game we have rooms for each level and separate rooms for introduction congrats etc.
+2. Object: An object is placed inside the game room. Some objects are visible like a pawn and there are other objects which are not visible. Like the input object which waits for an input and acts on it. All visible objects have a sprite attached which defines how the object looks. Objects can have events and actions configured to them. For example in our game when user clicks Escape, the exit object triggers and event and action to close the game.
+3. Sprite: A sprite can have one or more images. When it has more images those help in animating the sprite.
+4. Background: A background can be created using an image. Once it is defined it can be added to the room. There can be multiple backgrounds one on top of other.
+5. Sound: Sound can be added from a mp3 file. Once it is defined, it can be triggered using events and actions on objects.
+
 There are four key components to the game
 ## Draw the chess board and pieces
 1. Use sprites to design the black and white squares in the chess board. Finally take a snapshot and make it into a background in order to save memory.
