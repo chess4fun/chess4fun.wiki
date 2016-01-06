@@ -101,7 +101,8 @@ There are four key components to the game
 5. At any point you can exit the game by clicking the ESC key
 6. Score is displayed under the puzzle
 7. A jumping animation and sound show which level you are on
-# Upcoming features
+
+## Upcoming features
 1. Adding user and save game features
 2. Ability to download certificate of achievement
 3. Ability to change settings such as background, music, puzzles etc
