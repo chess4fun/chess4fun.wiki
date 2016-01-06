@@ -19,20 +19,21 @@ Brainstormed on various games we could build such as educational games, basket b
 3. Other chess based games don't give you options so that after you check all the options only one is correct.
 
 # Game flow
-1. User is shown a slash screen with game logo. In future we will add cool animations on this page
+1. User is shown a splash screen with game logo. In future we will add cool animations on this page
 2. User needs to press any key to begin
 3. User starts at level 1
 4. Each level can have any number of puzzles. In the initial version we have three puzzles per each level.
 5. Each level is named after a chess piece. 
-   level 1: Pawn
-   level 2: Knight
-   level 3: Bishop
-   level 4: Rook
-   level 5: Queen
+   level 1: Pawn, in this level animation of a pawn jumping with a corresponding sound is shown 
+   level 2: Knight, in this level animation of a pawn jumping with a corresponding sound is shown
+   level 3: Bishop, in this level animation of a pawn jumping with a corresponding sound is shown
+   level 4: Rook, in this level animation of a pawn jumping with a corresponding sound is shown
+   level 5: Queen, in this level animation of a pawn jumping with a corresponding sound is shown
+   The animations jump to a higher step as user answers a question. 
 6. After correctly answering all questions in a level user advances to next level
-7. A wrong answer will receive negative points (-3) and a correct answer will get you (+3)
+7. A wrong answer will receive negative points (-10) and a correct answer will get you (+10)
 8. There is no restriction on number of trials till getting the correct answer
-9. To exit the game press 'ESC'
+9. To exit the game they can press 'ESC' at anytime
 
 # Development Tools/ Resources
 1. Windows based game
@@ -97,7 +98,7 @@ There are four key components to the game
 1. We had to go through several tutorials to learn the tools. We build a few sample games to understand each components.
 2. We got help from our parents whenever we were stuck with a problem. They also helped us understand how to choose images and sounds that are royalty free.
 3. We initially tried to use Scratch to build our animations, but we could not find an easy way to pull those animations into our game. So we decided to build simple animations using sprites.
-4. We learnt a lot about working as a team and saving all work to github saved us several times
+4. We learnt a lot about working as a team and saving all work to github saved us several times. We did brainstorming, voting for name of the game etc.
 
 # User Guide
 ## Installation
