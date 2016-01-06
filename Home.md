@@ -24,11 +24,11 @@ Brainstormed on various games we could build such as educational games, basket b
 3. User starts at level 1
 4. Each level can have any number of puzzles. In the initial version we have three puzzles per each level.
 5. Each level is named after a chess piece. 
-   level 1: Pawn, in this level animation of a pawn jumping with a corresponding sound is shown 
-   level 2: Knight, in this level animation of a pawn jumping with a corresponding sound is shown
-   level 3: Bishop, in this level animation of a pawn jumping with a corresponding sound is shown
-   level 4: Rook, in this level animation of a pawn jumping with a corresponding sound is shown
-   level 5: Queen, in this level animation of a pawn jumping with a corresponding sound is shown
+   level 1: Pawn, in this level animation of a Pawn jumping with a corresponding sound is shown 
+   level 2: Knight, in this level animation of a Knight jumping with a corresponding sound is shown
+   level 3: Bishop, in this level animation of a Bishop jumping with a corresponding sound is shown
+   level 4: Rook, in this level animation of a Rook jumping with a corresponding sound is shown
+   level 5: Queen, in this level animation of a Queen jumping with a corresponding sound is shown
    The animations jump to a higher step as user answers a question. 
 6. After correctly answering all questions in a level user advances to next level
 7. A wrong answer will receive negative points (-10) and a correct answer will get you (+10)
@@ -66,7 +66,7 @@ There are four key components to the game
 3. set global variable for correct answer
 ![](https://github.com/chess4fun/chess4fun/blob/master/wikiimages/Draw_Options_Process.PNG)
 
-## Initialize game
+## Begin game
 1. Set the starting game level, puzzle, score etc
 2. Go to the first room 
 
