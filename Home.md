@@ -1,26 +1,24 @@
 Welcome to the chess4fun wiki!
 This is  our first game
-# Introduction to Chess
-# About Creators
-## Ananya
-[images](https://github.com/chess4fun/chess4fun/wiki/Achievements)
-## Dhvanish
-## Our coaches
+# Introduction
+This project is started with an aim of learning game design, coding, team-work and participating in [Georgia Educational Technology Fair](http://gatechfair.org/)
 
-# About the Game
-## Why do we need a new game?
+Why Game design?
+After reviewing all the topics for the technology fair we found game design most interesting and challenging.
+
+# About Creators
+## Ananya Sai Tadepalli
+3rd grader from Crabapple Crossing Elementary school. She loves to dance and play chess. Has been member of USCF and school chess club since 2012.
+[images](https://github.com/chess4fun/chess4fun/wiki/Achievements)
+## Dhvanish Vagela
+3rd grader from Crabapple Crossing Elementary school. He is a budding Basketball player and loves to play chess.
+
+# Game Design
+Brainstormed on various games we could build such as educational games, basket ball, but decided to build something on Chess because it was common interest for both of us.
+## Why do we need a new Chess game?
 1. Other chess based games aren't fun and make children lose interest in the game.
 2. Other chess based games make you loose more points when you get something wrong then if you give the correct answer.
 3. Other chess based games don't give you options so that after you check all the options only one is correct.
-4. 
-
-# Citations/ Credits
-1. "Game Maker Basic Chess Tutorial - Part 1/4: Setting Up the Board." <i>YouTube</i>. YouTube, n.d. Web. 06 Jan. 2016. &lt;https://www.youtube.com/watch?v=vEwNYf3rk7U&gt;. <span>Used this video to understand how to create a chess board and lay out chess pieces</span>
-2. "Chess Icons - Download 60 Free Chess Icons Here." <i>Chess Icons - Download 60 Free Chess Icons Here</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;http://www.iconarchive.com/tag/chess&gt;. <span>Used this source to download various icon for King, Queen etc</span>
-3. "GameMaker Tutorials: Using JSON Data." <i>JASON LEE ELLIOTT</i>. N.p., 21 May 2015. Web. 06 Jan. 2016. &lt;http://jasonleeelliott.com/using-json-data/&gt;. <span>Used this site to understand how to read puzzle data and create each puzzle.</span>
-4. "Mr. Data Converter." <i>Mr. Data Converter</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;https://shancarter.github.io/mr-data-converter/&gt;. <span>Used this tool to transform puzzle data in excel to json format.</span>
-5. "SoundBible.com." <i>Free Sound Clips</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;http://soundbible.com/&gt;. <span>Background sounds for the game were downloaded from this source</span>
-6. "Free Images - Pixabay." <i>Free Images - Pixabay</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;https://pixabay.com/&gt;. <span>Used this site for free images for backgrounds</span>
 
 # Game flow
 1. User is shown a slash screen with game logo. In future we will add cool animations on this page
@@ -47,7 +45,7 @@ This is  our first game
 6. Code sharing : [github](https://github.com/chess4fun/chess4fun)
 7. Documentation: [Github-wiki](https://github.com/chess4fun/chess4fun/wiki)
 
-# Design
+# Design Details
 ## Definition of Terms
 1. Room: A room is the screen space in which game is played. There can be multiple rooms. In our game we have rooms for each level and separate rooms for introduction congrats etc.
 2. Object: An object is placed inside the game room. Some objects are visible like a pawn and there are other objects which are not visible. Like the input object which waits for an input and acts on it. All visible objects have a sprite attached which defines how the object looks. Objects can have events and actions configured to them. For example in our game when user clicks Escape, the exit object triggers and event and action to close the game.
@@ -87,6 +85,15 @@ There are four key components to the game
 10. If it is not the last level congratulate user on completing the level. Increment the level. Assign points
 11. Restart the room at the current or new level
 ![](https://github.com/chess4fun/chess4fun/blob/master/wikiimages/Analyze_Input_Process.png)
+
+# Citations/ Credits
+1. "Game Maker Basic Chess Tutorial - Part 1/4: Setting Up the Board." <i>YouTube</i>. YouTube, n.d. Web. 06 Jan. 2016. &lt;https://www.youtube.com/watch?v=vEwNYf3rk7U&gt;. <span>Used this video to understand how to create a chess board and lay out chess pieces</span>
+2. "Chess Icons - Download 60 Free Chess Icons Here." <i>Chess Icons - Download 60 Free Chess Icons Here</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;http://www.iconarchive.com/tag/chess&gt;. <span>Used this source to download various icon for King, Queen etc</span>
+3. "GameMaker Tutorials: Using JSON Data." <i>JASON LEE ELLIOTT</i>. N.p., 21 May 2015. Web. 06 Jan. 2016. &lt;http://jasonleeelliott.com/using-json-data/&gt;. <span>Used this site to understand how to read puzzle data and create each puzzle.</span>
+4. "Mr. Data Converter." <i>Mr. Data Converter</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;https://shancarter.github.io/mr-data-converter/&gt;. <span>Used this tool to transform puzzle data in excel to json format.</span>
+5. "SoundBible.com." <i>Free Sound Clips</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;http://soundbible.com/&gt;. <span>Background sounds for the game were downloaded from this source</span>
+6. "Free Images - Pixabay." <i>Free Images - Pixabay</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;https://pixabay.com/&gt;. <span>Used this site for free images for backgrounds</span>
+
 
 # User Guide
 ## Installation
