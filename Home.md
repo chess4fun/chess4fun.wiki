@@ -1,5 +1,3 @@
-Welcome to the chess4fun wiki!
-This is  our first game
 # Introduction
 This project is started with an aim of learning game design, coding, team-work and participating in [Georgia Educational Technology Fair](http://gatechfair.org/)
 
