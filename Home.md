@@ -100,6 +100,8 @@ There are four key components to the game
 3. For each puzzle 4 options are shown
 4. Click the number corresponding to the correct answer in order to score points and move to next puzzle
 5. At any point you can exit the game by clicking the ESC key
+6. Score is displayed under the puzzle
+7. A jumping animation and sound show which level you are on
 # Upcoming features
 1. Adding user and save game features
 2. Ability to download certificate of achievement
