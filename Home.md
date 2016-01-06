@@ -15,6 +15,7 @@ This is  our first game
 4. 
 
 # Citations/ Credits
+"Chess Icons - Download 60 Free Chess Icons Here." <i>Chess Icons - Download 60 Free Chess Icons Here</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;http://www.iconarchive.com/tag/chess&gt;.
 
 
 # Game flow
