@@ -93,6 +93,12 @@ There are four key components to the game
 6. "Free Images - Pixabay." <i>Free Images - Pixabay</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;https://pixabay.com/&gt;. <span>Used this site for free images for backgrounds</span>
 
 
+# Experience
+1. We had to go through several tutorials to learn the tools. We build a few sample games to understand each components.
+2. We got help from our parents whenever we were stuck with a problem. They also helped us understand how to choose images and sounds that are royalty free.
+3. We initially tried to use Scratch to build our animations, but we could not find an easy way to pull those animations into our game. So we decided to build simple animations using sprites.
+4. We learnt a lot about working as a team and saving all work to github saved us several times
+
 # User Guide
 ## Installation
 1. Download the installer from link
