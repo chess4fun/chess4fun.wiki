@@ -21,6 +21,7 @@ This is  our first game
 4. "Mr. Data Converter." <i>Mr. Data Converter</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;https://shancarter.github.io/mr-data-converter/&gt;. <span>Used this tool to transform puzzle data in excel to json format.</span>
 5. "SoundBible.com." <i>Free Sound Clips</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;http://soundbible.com/&gt;. <span>Background sounds for the game were downloaded from this source</span>
 6. "Free Images - Pixabay." <i>Free Images - Pixabay</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;https://pixabay.com/&gt;. <span>Used this site for free images for backgrounds</span>
+
 # Game flow
 1. User is shown a slash screen with game logo. In future we will add cool animations on this page
 2. User needs to press any key to begin
