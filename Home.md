@@ -15,11 +15,12 @@ This is  our first game
 4. 
 
 # Citations/ Credits
-"Game Maker Basic Chess Tutorial - Part 1/4: Setting Up the Board." <i>YouTube</i>. YouTube, n.d. Web. 06 Jan. 2016. &lt;https://www.youtube.com/watch?v=vEwNYf3rk7U&gt;. <span>Used this video to understand how to create a chess board and lay out chess pieces</span>
-"Chess Icons - Download 60 Free Chess Icons Here." <i>Chess Icons - Download 60 Free Chess Icons Here</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;http://www.iconarchive.com/tag/chess&gt;. <span>Used this source to download various icon for King, Queen etc</span>
-
-
-
+1. "Game Maker Basic Chess Tutorial - Part 1/4: Setting Up the Board." <i>YouTube</i>. YouTube, n.d. Web. 06 Jan. 2016. &lt;https://www.youtube.com/watch?v=vEwNYf3rk7U&gt;. <span>Used this video to understand how to create a chess board and lay out chess pieces</span>
+2. "Chess Icons - Download 60 Free Chess Icons Here." <i>Chess Icons - Download 60 Free Chess Icons Here</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;http://www.iconarchive.com/tag/chess&gt;. <span>Used this source to download various icon for King, Queen etc</span>
+3. "GameMaker Tutorials: Using JSON Data." <i>JASON LEE ELLIOTT</i>. N.p., 21 May 2015. Web. 06 Jan. 2016. &lt;http://jasonleeelliott.com/using-json-data/&gt;. <span>Used this site to understand how to read puzzle data and create each puzzle.</span>
+4. "Mr. Data Converter." <i>Mr. Data Converter</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;https://shancarter.github.io/mr-data-converter/&gt;. <span>Used this tool to transform puzzle data in excel to json format.</span>
+5. "SoundBible.com." <i>Free Sound Clips</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;http://soundbible.com/&gt;. <span>Background sounds for the game were downloaded from this source</span>
+6. "Free Images - Pixabay." <i>Free Images - Pixabay</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;https://pixabay.com/&gt;. <span>Used this site for free images for backgrounds</span>
 # Game flow
 1. User is shown a slash screen with game logo. In future we will add cool animations on this page
 2. User needs to press any key to begin
