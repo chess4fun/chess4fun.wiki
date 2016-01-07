@@ -8,7 +8,7 @@ After reviewing all the topics for the technology fair we found game design most
 ## Ananya Sai Tadepalli
 3rd grader from Crabapple Crossing Elementary school. She loves to dance and play chess. Has been member of USCF and school chess club since 2012.
 [images](https://github.com/chess4fun/chess4fun/wiki/Achievements)
-## Dhvanish Vagela
+## Dhvanish Vaghela
 3rd grader from Crabapple Crossing Elementary school. He is a budding Basketball player and loves to play chess.
 
 # Game Design
