@@ -92,6 +92,7 @@ There are four key components to the game
 4. "Mr. Data Converter." <i>Mr. Data Converter</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;https://shancarter.github.io/mr-data-converter/&gt;. <span>Used this tool to transform puzzle data in excel to json format.</span>
 5. "SoundBible.com." <i>Free Sound Clips</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;http://soundbible.com/&gt;. <span>Background sounds for the game were downloaded from this source</span>
 6. "Free Images - Pixabay." <i>Free Images - Pixabay</i>. N.p., n.d. Web. 06 Jan. 2016. &lt;https://pixabay.com/&gt;. <span>Used this site for free images for backgrounds</span>
+7. "Create a Text GIF." <i>Bloggif : Create Text GIF for Free</i>. N.p., n.d. Web. 06 Jan. 2016. <span>Used this site to create animated text</span>
 
 
 # Experience
